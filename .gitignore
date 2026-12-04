@@ -3,6 +3,7 @@ node_modules/
 out/
 .DS_Store
 *.log
-.env*.local
+
+# Vercel + secrets
 .vercel
-.env
+.env*
